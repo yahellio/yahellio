@@ -1,7 +1,7 @@
 <h1 align="center">Vladislav Yakhnovets</h1>
 
 <h3 align="center">
-Frontend Developer • CS Student
+Frontend Developer
 </h3>
 
 <p align="center">
@@ -23,7 +23,7 @@ Frontend Developer • CS Student
 
 ## 💫 About Me
 
-Frontend Developer with **~1 year of commercial experience**, currently in my **4th year** at BSUIR (Belarusian State University of Informatics and Radioelectronics), studying **Software Engineering**.
+Frontend Developer with **~1 year of commercial experience**.
 
 I build interfaces with **React**, **TypeScript** and **JavaScript**, and have hands-on experience with static site generation via **Hugo** and bundling with **Vite**.
 
@@ -49,7 +49,6 @@ Alongside my studies, I combine academic knowledge with real production work, sh
 - 🧩 Component Architecture & Reusability
 - 🔧 Build Tools & Frontend Workflows
 - 🤖 Diving into AI & Neural Networks
-- 🤝 Git-based Team Collaboration
 
 ---
 
@@ -70,10 +69,6 @@ Hugo • Vite • npm / yarn
 ### Styling
 
 CSS Modules • Flexbox / Grid • Sass
-
-### Version Control & Workflow
-
-Git • GitHub • Code Review • Branching Workflows • Agile/Scrum Basics
 
 ### Learning / Exploring
 
