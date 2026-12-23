@@ -23,7 +23,7 @@ Frontend Developer
 
 ## 💫 About Me
 
-Frontend Developer with **~1 year of commercial experience**.
+Frontend Developer with **2 year of commercial experience**.
 
 I build interfaces with **React**, **TypeScript** and **JavaScript**, and have hands-on experience with static site generation via **Hugo** and bundling with **Vite**.
 
